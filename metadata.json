@@ -1,0 +1,8 @@
+{
+  "name": "SATHY JARVIS",
+  "description": "Ultimate Iron Man JARVIS - Full Human-Level Multimodal AI",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
